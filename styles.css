@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background: linear-gradient(135deg, #f8efef, #edf4f4, #f6f0e8);
+    color: #3f3a3a;
+}
+
+.page-wrapper {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+.hero-section {
+    background-color: rgba(255, 255, 255, 0.82);
+    border-radius: 24px;
+    padding: 35px;
+    box-shadow: 0 14px 32px rgba(125, 111, 111, 0.12);
+}
+
+.intro-text {
+    flex: 1;
+    text-align: center;
+}
+
+.eyebrow {
+    font-family: "Courier New", monospace;
+    color: #b38686;
+    margin-bottom: 6px;
+}
+
+.intro-text h1 {
+    margin: 0;
+    font-size: 3rem;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #5b474b;
+}
+
+.intro-text p {
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 999px;
+    font-weight: bold;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.section-card {
+    background-color: rgba(255, 255, 255, 0.84);
+    padding: 24px;
+    border-radius: 20px;
+    box-shadow: 0 10px 24px rgba(125, 111, 111, 0.1);
+}
+
+.section-card p {
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+.footer-section {
+    margin-top: 30px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.84);
+    padding: 28px;
+    border-radius: 24px;
+    box-shadow: 0 10px 24px rgba(125, 111, 111, 0.1);
+}
+
+.footer-section h2 {
+    margin-top: 0;
+    color: #5b474b;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.footer-links a {
+    display: inline-block;
+    margin: 8px 10px 0;
+    text-decoration: none;
+    color: #8c5f66;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    color: #5b474b;
+}
+
+@media (max-width: 768px) {
+    .page-wrapper {
+        padding: 18px;
+    }
+
+    .hero-section {
+        text-align: center;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-text h1 {
+        font-size: 2.4rem;
+    }
+}

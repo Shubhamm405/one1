@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" role="img" aria-label="Stylized portrait of Codex">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6dede"/>
+      <stop offset="100%" stop-color="#dbeceb"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" rx="40" fill="url(#bg)"/>
+  <circle cx="250" cy="180" r="88" fill="#fff7f7"/>
+  <path d="M145 388c24-66 82-101 105-101s81 35 105 101" fill="#fff7f7"/>
+  <circle cx="222" cy="170" r="8" fill="#786368"/>
+  <circle cx="278" cy="170" r="8" fill="#786368"/>
+  <path d="M222 217c17 15 39 15 56 0" fill="none" stroke="#786368" stroke-width="8" stroke-linecap="round"/>
+  <text x="250" y="455" text-anchor="middle" font-size="56" font-family="Georgia, serif" fill="#6d565b">C</text>
+</svg>
